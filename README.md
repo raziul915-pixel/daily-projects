@@ -12,9 +12,9 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 ## Daily log
 | Day | Date | Project | Topic |
 |-----|------|---------|-------|
-| 01 | | _coming soon_ | Python basics |
+| 01 | 2026-11-29 | [Number Guessing Game](day-01-guessing-game/) | Python basics |
 
 ## How this repo works
-- Each day gets a folder: `day-01-name/` with code, a README and notes.
+- Each day gets a folder: `day-XX-name/` with code, a README and notes.
 - Every project explains what was learned and how to rebuild it.
 - Details: [docs/hybrid-workflow.md](docs/hybrid-workflow.md)
