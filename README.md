@@ -1,0 +1,20 @@
+# Daily Projects
+
+One small Python / ML / AI project every day, built to learn by doing.
+
+## Featured projects (promoted to their own repos)
+_None yet. The best projects get polished and moved to their own repo every 1-2 weeks._
+
+| Project | Repo | Skills |
+|---------|------|--------|
+| - | - | - |
+
+## Daily log
+| Day | Date | Project | Topic |
+|-----|------|---------|-------|
+| 01 | | _coming soon_ | Python basics |
+
+## How this repo works
+- Each day gets a folder: `day-01-name/` with code, a README and notes.
+- Every project explains what was learned and how to rebuild it.
+- Details: [docs/hybrid-workflow.md](docs/hybrid-workflow.md)
