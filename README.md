@@ -14,6 +14,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 |-----|------|---------|-------|
 | 01 | 2026-11-29 | [Number Guessing Game](day-01-guessing-game/) | Python basics |
 | 02 | 2026-11-29 | [To-Do List CLI](day-02-todo-list-cli/) | Python basics: lists, functions, JSON files |
+| 03 | 2026-11-30 | [Temperature Converter](day-03-temperature-converter/) | Python basics: functions, floats, validation |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
