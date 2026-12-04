@@ -17,6 +17,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 03 | 2026-11-30 | [Temperature Converter](day-03-temperature-converter/) | Python basics: functions, floats, validation |
 | 04 | 2026-12-02 | [Word Frequency Counter](day-04-word-frequency/) | Python basics: dicts, strings, sorting |
 | 05 | 2026-12-03 | [Calculator with Classes](day-05-calculator-classes/) | Python basics: classes, methods, exceptions |
+| 06 | 2026-12-04 | [Number Statistics](day-06-number-statistics/) | Python basics: loops, lists, edge cases |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
