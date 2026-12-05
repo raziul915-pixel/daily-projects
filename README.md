@@ -18,6 +18,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 04 | 2026-12-02 | [Word Frequency Counter](day-04-word-frequency/) | Python basics: dicts, strings, sorting |
 | 05 | 2026-12-03 | [Calculator with Classes](day-05-calculator-classes/) | Python basics: classes, methods, exceptions |
 | 06 | 2026-12-04 | [Number Statistics](day-06-number-statistics/) | Python basics: loops, lists, edge cases |
+| 07 | 2026-12-05 | [File Renamer Preview](day-07-file-renamer-preview/) | Python basics: pathlib, dry runs, safe side effects |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
