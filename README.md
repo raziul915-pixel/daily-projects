@@ -19,6 +19,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 05 | 2026-12-03 | [Calculator with Classes](day-05-calculator-classes/) | Python basics: classes, methods, exceptions |
 | 06 | 2026-12-04 | [Number Statistics](day-06-number-statistics/) | Python basics: loops, lists, edge cases |
 | 07 | 2026-12-05 | [File Renamer Preview](day-07-file-renamer-preview/) | Python basics: pathlib, dry runs, safe side effects |
+| 08 | 2026-12-07 | [Password Strength Checker](day-08-password-strength/) | Python basics: regex, rules, scoring |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
