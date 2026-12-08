@@ -7,7 +7,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 
 | Project | Repo | Skills |
 |---------|------|--------|
-| - | - | - |
+| [Merge Sort Visualizer](day-10-merge-sort/) | pending | Merge Sort Visualizer |
 
 ## Daily log
 | Day | Date | Project | Topic |
@@ -21,6 +21,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 07 | 2026-12-05 | [File Renamer Preview](day-07-file-renamer-preview/) | Python basics: pathlib, dry runs, safe side effects |
 | 08 | 2026-12-07 | [Password Strength Checker](day-08-password-strength/) | Python basics: regex, rules, scoring |
 | 09 | 2026-12-07 | [Coin Flip Simulator](day-09-coin-flip-simulator/) | Python basics: random, loops, reproducibility |
+| 10 | 2026-12-08 | [Merge Sort Visualizer](day-10-merge-sort/) | Python basics: recursion, algorithms, stability |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
