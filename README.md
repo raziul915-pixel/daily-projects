@@ -22,6 +22,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 08 | 2026-12-07 | [Password Strength Checker](day-08-password-strength/) | Python basics: regex, rules, scoring |
 | 09 | 2026-12-07 | [Coin Flip Simulator](day-09-coin-flip-simulator/) | Python basics: random, loops, reproducibility |
 | 10 | 2026-12-08 | [Merge Sort Visualizer](day-10-merge-sort/) | Python basics: recursion, algorithms, stability |
+| 11 | 2026-12-12 | [Contact Book](day-11-contact-book/) | Python basics: classes, CRUD, JSON persistence |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
