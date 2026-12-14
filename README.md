@@ -24,6 +24,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 10 | 2026-12-08 | [Merge Sort Visualizer](day-10-merge-sort/) | Python basics: recursion, algorithms, stability |
 | 11 | 2026-12-12 | [Contact Book](day-11-contact-book/) | Python basics: classes, CRUD, JSON persistence |
 | 12 | 2026-12-13 | [Log File Analyzer](day-12-log-file-analyzer/) | Python basics: regex, file parsing, counters |
+| 13 | 2026-12-14 | [Dice Roller Stats](day-13-dice-roller-stats/) | Python basics: random, collections.Counter, probability |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
