@@ -29,6 +29,7 @@ _None yet. The best projects get polished and moved to their own repo every 1-2 
 | 15 | 2026-12-17 | [Daily Practice Drill](day-15-practice-drill/) | Python basics: strings, dicts, counters |
 | 16 | 2026-12-17 | [Daily Practice Drill](day-16-practice-drill/) | Python basics: strings, dicts, counters |
 | 17 | 2026-12-18 | [Daily Practice Drill](day-17-practice-drill/) | Python basics: strings, dicts, counters |
+| 18 | 2026-12-19 | [Daily Practice Drill](day-18-practice-drill/) | Python basics: strings, dicts, counters |
 
 ## How this repo works
 - Each day gets a folder: `day-XX-name/` with code, a README and notes.
